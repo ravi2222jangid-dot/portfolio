@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>
+	My Portfolio
+</title>
+<style>
+	main {
+		max-width: 1020px;
+		margin: 0 auto;
+	}
+	.navbar{
+		display: flex;
+		justify-content: space-between;
+		background-color: #222;
+		padding: 10px;
+		color: white;
+		align-items: center;
+	}
+	.inner-nav{
+		display: flex;
+		gap: 10px;
+	}
+	.inner-nav a{
+     color: white;
+     text-decoration: none;
+	}
+#myform form{
+	display: flex;
+	flex-direction: column;
+	width: 400px;
+	margin: 0 auto;
+	gap: 10px;
+}
+.my-cards{
+	display: flex;
+	flex-direction: row;
+	gap: 20px;
+	justify-content: center;
+}
+.my-cards .cards {
+	background-color: red;
+	color: white;
+	padding: 20px;
+	border-radius: 10px;
+}
+.mylogo {
+         max-width: 150px;
+}
+	.myclass{
+		background-color: grey;
+		font-size: 18px;
+		padding-left: 20px;
+		padding-right: 20px;
+	}
+	.moclass{
+		background-color: grey;
+		font-size: 18px;
+		padding-left: 20px;
+		padding-right: 20px;
+	}
+	.contactclass{
+		background-color: grey;
+		font-size: 18px;
+		padding-left: 20px;
+		padding-right: 20px;
+	}
+	.form-outer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+        }
+
+        .my-details {
+            display: flex;
+            flex-direction: column;
+            margin: 5PX;
+        }
+
+	h1 {
+		font-size: 19px;
+		text-align: center;
+	}
+	h2 {font-size: 30px;
+		text-align: center;
+	}
+	h3 {font-size: 30px;
+		text-align: center;
+	}
+	h4 {font-size: 30px;
+		text-align: center;
+	}
+	h5 {font-size: 30px;
+		text-align: center;
+	}
+	h6 {font-size: 30px;
+		text-align: center;
+	}
+	@media (max-width: 768px) {
+          .my-cards{
+          	flex-direction: column;
+          }
+          .navbar{
+          	flex-direction: column;
+          }
+           .form-outer{
+          	flex-direction: column;
+          }
+      }
+	
+</style>
+</head>
+
+<body>
+	<main>
+	<nav class="navbar">
+		<img  class="mylogo" src="https://www.biyanicolleges.org/wp-content/uploads/2024/03/cropped-cropped-logo-1.png.webp" alt="My Logo Image">
+		<div class="inner-nav">
+		<a href="#aboutteam">Home</a>
+		<a href="#abouthobby">My Hobby</a>
+		<a href="#myform">Contact Us</a>
+	</div>
+	</nav>
+	
+
+
+
+	<section class="myclass" id="aboutteam">
+
+	<h1>
+		My Name is Ravi.
+	</h1>
+	<h2>
+		My Name is Ravi.
+	</h2>
+	<h3>
+		My Name is Ravi.
+	</h3>
+	<h4>
+		My Name is Ravi.
+	</h4>
+	<h5>
+		My Name is Ravi.
+	</h5>
+	<h6>
+		My Name is Ravi.
+	</h6>
+	<h3>
+		I'm from 6th Sem and from BCA stream. 
+	</h3>
+	</section>
+
+
+
+	<p>
+		I'm from Jaipur and my
+		college name is Biyani 
+        College of Science and Management,
+         Jaipur.
+	</p>
+
+
+
+
+	<section class="moclass" id="abouthobby">
+		<h1>
+			MY HOBBY
+		</h1>
+		<div class="my-cards">
+			<div class="cards">
+		<h1>
+			My Name Is Ravi.
+		</h1>
+		<h3>
+			I Am From Jaipur.
+		</h3>
+		<p>I Am persuing BCA From Biyani</p>
+		<p>College Of Science and Management.</p>
+	</div>
+	<div class="cards">
+		<h1>
+			My Hobby Is.
+		</h1>
+		<h3>
+			I Like To Travel Around.
+		</h3>
+		<p>
+			I Like to Travel Any Place.
+		</p>
+	</div>
+	</div>
+	</section>
+
+
+
+	<section class="moclass">
+		<h1>Cube</h1>
+		<details>
+			<summary>I have a secret.</summary>
+			<p>I can solve the Rubik's cube in a minute.</p>
+		</details>
+	</section>
+
+
+	<section class="moclass">
+		<h1>My Hobby</h1>
+		<div class="my-cards">
+			<div class="cards">
+		<label>My HTML Progress</label>
+		<progress value="70" max="100"></progress>
+	
+</div>
+<div class="cards">
+		<label>My Course Progress</label>
+		<meter value="7" min="3" max="10" low="4" high="7"></meter>
+		</div>
+</div>
+</section>
+
+
+
+<section class="contactclass" id="myform">
+            <h3>
+				Contact Us
+			</h3>
+			<div class="form-outer">
+				<div class="my-details">
+					<h1>My Email:</h1>
+					<p>hello@ravij.com</p>
+					<h3>My Phone:</h3>
+					<p>+91 23345 45678</p>
+				</div>
+		<form id="myForm">
+			<input id="name" type="text" name="text" placeholder="Your Name" required>
+			<input id="email" type="email" name="E-mail" placeholder="Your E-mail">
+            <input type="date" name="date">
+            <select>
+            	<option>1st Year</option>
+            	<option>2nd Year</option>
+            	<option>3rd Year</option>
+            </select>
+            <input list="browsers" id="mylist"
+            placeholder="select or type...">
+            <datalist id="browsers">
+            	<option>1st Year</option>
+            	<option>2nd Year</option>
+            	<option>3rd Year</option>
+            </datalist>
+			<textarea id="textarea" rows="4" placeholder="Your Message"></textarea>
+			<button type="submit">Submit</button>
+		    </form>
+
+			</div>
+		
+	</section>
+
+<br>
+
+
+
+	<section class="moclass">
+		<h1> DESIGN </h1>
+		<input type="color" name="color">
+		<br>
+		<input type="date" name="date">
+		<br>
+		<input type="range" value="70" max="100">
+	</section>
+
+
+
+	<section class="moclass">
+		<h1>Student Table</h1>
+		<table border="1">
+			<thead>
+				<tr>
+					<th>Sr. No.</th>
+					<th>Student Name</th>
+					<th>Student Class</th>
+					<th>Student Hobby</th>
+					<th>Student Progress</th>
+					<th>Student Record</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+			<td>1</td>
+			<td>Mohit</td>
+			<td>1st Year</td>
+			<td>Cricket</td>
+			<td><progress value="40" max="100"></progress></td>
+			<td><meter value="7" min="2" max="10" low="3" high="8"></td>
+		</tr>
+		<tr>
+			<td>2</td>
+			<td>Rahul</td>
+			<td>2nd Year</td>
+			<td>Vollyball</td>
+			<td><progress value="60" max="100"></progress></td>
+			<td><meter value="7" min="5" max="10" low="6" high="9"></td>
+		</tr>
+	</tbody>
+
+		</table>
+	</section>
+       
+
+
+       <section class="moclass">
+       	<h1>My Audio</h1>
+     	<audio controls loop>
+     		<source src="C:\Users\ravij\OneDrive\Desktop\INTERNSHIP WORKSHOP\Ganesha Introduction Animated Video for Wedding Invitations  Shri Ganesh Animation Video Background - dream_shoot.mp3">
+     	</audio>
+     </section>
+
+
+
+     <section class="moclass" id="myvideo">
+     	<h1>My Video</h1>
+     	<video loop controls muted poster="C:\Users\ravij\OneDrive\Desktop\INTERNSHIP WORKSHOP\ganesha_PNG27.png" width="340px">
+
+     		<source src="C:\Users\ravij\OneDrive\Desktop\INTERNSHIP WORKSHOP\Ganesha Introduction Animated Video for Wedding Invitations  Shri Ganesh Animation Video Background - dream_shoot (1080p, h264).mp4" type="video/mp4">
+     	</video>
+     </section>
+
+
+
+	</main>
+
+</body>
+</html>
